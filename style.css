@@ -203,7 +203,6 @@ footer {
     animation-duration: 0.01ms !important;
   }
   }
-
 /* DevStore Premium Design */
 body{background:radial-gradient(ellipse at top left,#191447 0%,#0a0e2a 55%);min-height:100vh}
 header{position:sticky;top:0;z-index:100;background:rgba(10,14,42,.96);backdrop-filter:blur(14px);border-bottom:1px solid #37306c}
@@ -221,4 +220,21 @@ input:focus{outline:3px solid #a78bfa;outline-offset:2px}
 .btn:hover,.chips button:hover{transform:translateY(-2px)}
 footer{border-top:1px solid #2b3170;padding-top:20px;line-height:1.8}
 @media(max-width:520px){header{padding:12px 14px}nav{gap:14px;font-size:.9rem}main{padding:16px 14px 28px}.hero{padding:24px 17px}.grid{grid-template-columns:minmax(0,1fr)}.card{padding:12px}}
+/* Clearly Visible Design Update */
+body {
+  background: #080b1c !important;
+}
+header {
+  background: #111634 !important;
+  border-bottom: 2px solid #8b5cf6 !important;
+}
+.hero {
+  background: linear-gradient(135deg, #7c3aed, #312e81) !important;
+  border: 2px solid #a78bfa !important;
+}
+.card {
+  background: #171d40 !important;
+  border: 1px solid #8b5cf6 !important;
+  border-radius: 20px !important;
+}
 
