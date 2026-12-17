@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://devanshcreats09.github.io/Devstore-/sitemap.xml
