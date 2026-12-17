@@ -203,4 +203,7 @@ footer {
     animation-duration: 0.01ms !important;
   }
   }
+body {
+  background-color: #101020;
+}
 
