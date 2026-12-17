@@ -204,3 +204,21 @@ footer {
   }
   }
 
+/* DevStore Premium Design */
+body{background:radial-gradient(ellipse at top left,#191447 0%,#0a0e2a 55%);min-height:100vh}
+header{position:sticky;top:0;z-index:100;background:rgba(10,14,42,.96);backdrop-filter:blur(14px);border-bottom:1px solid #37306c}
+.brand{font-size:1.55rem;letter-spacing:-.6px}
+nav a{transition:color .2s}
+nav a:hover{color:#c4b5fd}
+main{padding-top:24px;padding-bottom:36px}
+.hero{background:radial-gradient(circle at 90% 10%,#6045a8 0%,transparent 40%),linear-gradient(135deg,#31206f,#17194b);border:1px solid #494080;box-shadow:0 16px 38px #0003}
+input{border:1px solid #c4b5fd;box-shadow:0 5px 20px #0002}
+input:focus{outline:3px solid #a78bfa;outline-offset:2px}
+.card{background:linear-gradient(145deg,#1b204f,#111633);border-color:#37306c;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#a78bfa}
+.icon{box-shadow:0 5px 18px #8b5cf633}
+.btn,.chips button,.stars button{transition:transform .2s,background .2s}
+.btn:hover,.chips button:hover{transform:translateY(-2px)}
+footer{border-top:1px solid #2b3170;padding-top:20px;line-height:1.8}
+@media(max-width:520px){header{padding:12px 14px}nav{gap:14px;font-size:.9rem}main{padding:16px 14px 28px}.hero{padding:24px 17px}.grid{grid-template-columns:minmax(0,1fr)}.card{padding:12px}}
+
