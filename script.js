@@ -1,12 +1,11 @@
 // 1) PASTE YOUR FIREBASE WEB CONFIG HERE
 // Firebase console > Project settings > General > Your apps > Web app > Config
 const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyChAka6sRkLNy-D9dzfZl9yChdQoNagWfs",
+  authDomain: "devstore-38109.firebaseapp.com",
+  projectId: "devstore-38109",
+  appId: "1:817291283135:web:71cc45049d2153c4aad40a"
 };
-
 // 2) STORE CATALOG. Source links last looked up: 16 December 2026
 const items = [
   {id:"vlc", name:"VLC for Android", type:"apps", cat:"Media", featured:true, by:"VideoLAN", source:"Google Play", url:"https://play.google.com/store/apps/details?id=org.videolan.vlc", text:"Plays video and audio files and network streams."},
